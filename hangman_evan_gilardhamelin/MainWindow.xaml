@@ -1,0 +1,71 @@
+﻿<Window x:Class="hangman_evan_gilardhamelin.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:hangman_evan_gilardhamelin"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="6*"/>
+            <RowDefinition Height="2*"/>
+        </Grid.RowDefinitions>
+
+
+        <!--******************************************** Zone title *********************************************-->
+        <Grid Grid.Row="0">
+            <TextBlock Text="Pendu" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="24" FontWeight="Bold"/>
+        </Grid>
+        <!--******************************************** End of  Zone title *********************************************-->
+
+        <!--******************************************** Zone game *********************************************-->
+        <Grid Grid.Row="1">
+            <!-- Game content goes here -->
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="4*"/>
+                <ColumnDefinition Width="6*"/>
+            </Grid.ColumnDefinitions>
+
+            <!--********************************************  Zone Image *********************************************-->
+            <Grid Grid.Column="0" Name="grid_Image">
+
+            </Grid>
+
+            <!--******************************************** End of Zone Imaage *********************************************-->
+
+
+            <!--********************************************  Zone keypad *********************************************-->
+            <Grid Grid.Column="1" Name="grid_KeyPad">
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+
+
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <Button Grid.Row="0" Grid.Column="0" Content="A"></Button>
+
+
+
+            </Grid>
+
+            <!--******************************************** End of Zone keypad *********************************************-->
+        </Grid>
+        <!--******************************************** End of Zone game *********************************************-->
+
+    </Grid>
+</Window>
