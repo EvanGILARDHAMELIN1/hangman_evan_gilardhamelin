@@ -10,29 +10,25 @@
     <Grid>
 
         <Grid.RowDefinitions>
-            <RowDefinition Height="2*"/>
+            <RowDefinition Height="4*"/>
             <RowDefinition Height="10*"/>
-            <RowDefinition Height="2*"/>
+            <RowDefinition Height="3*"/>
         </Grid.RowDefinitions>
 
 
         <!--******************************************** Zone title *********************************************-->
         <Grid Grid.Row="0">
-            <TextBlock Text="꧁♱ THE FALLEN ANGEL ♱꧂" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="24" FontWeight="Bold"/>
+            <TextBlock Text="꧁♱ THE FALLEN ANGEL ♱꧂" HorizontalAlignment="Center" VerticalAlignment="Top" FontSize="25" FontWeight="Bold" Margin="0,21,0,0"/>
         </Grid>
         <!--******************************************** End of  Zone title *********************************************-->
 
-        <!--******************************************** Zone game *********************************************-->
-        <Grid.RowDefinitions>
-            <RowDefinition Height="2*"/>
-            <RowDefinition Height="5*"/>
-        </Grid.RowDefinitions>
+
 
         <!-- Mot à deviner -->
         <StackPanel Grid.Row="0"
 Orientation="Horizontal"
 HorizontalAlignment="Center"
-VerticalAlignment="Center">
+VerticalAlignment="Top" Margin="0,32,0,0">
 
             <TextBlock Text="_" FontSize="35" Foreground="Black" Margin="10"/>
             <TextBlock Text="_" FontSize="35" Foreground="Black" Margin="10"/>
@@ -48,7 +44,7 @@ VerticalAlignment="Center">
 
         <Grid Grid.Row="2">
             <!-- Game content goes here -->
-            
+
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="*"/>
                 <ColumnDefinition Width="400"/>
@@ -72,12 +68,12 @@ VerticalAlignment="Center">
                     <ColumnDefinition Width="*"/>
                     <ColumnDefinition Width="*"/>
                     <ColumnDefinition Width="*"/>
-                    
+
                     <ColumnDefinition Width="*"/>
                     <ColumnDefinition Width="*"/>
                     <ColumnDefinition Width="*"/>
                     <ColumnDefinition Width="*"/>
-                    
+
                     <ColumnDefinition Width="*"/>
                     <ColumnDefinition Width="*"/>
                     <ColumnDefinition Width="*"/>
@@ -95,12 +91,12 @@ VerticalAlignment="Center">
                 <Button Grid.Row="0" Grid.Column="1" Content="B"></Button>
                 <Button Grid.Row="0" Grid.Column="2" Content="C"></Button>
                 <Button Grid.Row="0" Grid.Column="3" Content="D"></Button>
-                
+
                 <Button Grid.Row="0" Grid.Column="4" Content="E"></Button>
                 <Button Grid.Row="0" Grid.Column="5" Content="F"></Button>
                 <Button Grid.Row="0" Grid.Column="6" Content="G"></Button>
                 <Button Grid.Row="0" Grid.Column="7" Content="H"></Button>
-                
+
                 <Button Grid.Row="0" Grid.Column="8" Content="I"></Button>
                 <Button Grid.Row="0" Grid.Column="9" Content="J"></Button>
                 <Button Grid.Row="0" Grid.Column="10" Content="K"></Button>
@@ -137,7 +133,7 @@ VerticalAlignment="Center">
                         </Style.Resources>
                     </Style>
                 </Grid.Resources>
-                
+
 
 
 
