@@ -6,7 +6,9 @@
         xmlns:local="clr-namespace:hangman_evan_gilardhamelin"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
+
     <Grid>
+
         <Grid.RowDefinitions>
             <RowDefinition Height="2*"/>
             <RowDefinition Height="10*"/>
@@ -21,8 +23,32 @@
         <!--******************************************** End of  Zone title *********************************************-->
 
         <!--******************************************** Zone game *********************************************-->
+        <Grid.RowDefinitions>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="5*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Mot à deviner -->
+        <StackPanel Grid.Row="0"
+Orientation="Horizontal"
+HorizontalAlignment="Center"
+VerticalAlignment="Center">
+
+            <TextBlock Text="_" FontSize="35" Foreground="Black" Margin="10"/>
+            <TextBlock Text="_" FontSize="35" Foreground="Black" Margin="10"/>
+            <TextBlock Text="_" FontSize="35" Foreground="Black" Margin="10"/>
+            <TextBlock Text="_" FontSize="35" Foreground="Black" Margin="10"/>
+            <TextBlock Text="_" FontSize="35" Foreground="Black" Margin="10"/>
+
+        </StackPanel>
+
+
+
+
+
         <Grid Grid.Row="2">
             <!-- Game content goes here -->
+            
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="*"/>
                 <ColumnDefinition Width="400"/>
@@ -111,6 +137,7 @@
                         </Style.Resources>
                     </Style>
                 </Grid.Resources>
+                
 
 
 
