@@ -9,23 +9,24 @@
     <Grid>
         <Grid.RowDefinitions>
             <RowDefinition Height="2*"/>
-            <RowDefinition Height="6*"/>
+            <RowDefinition Height="10*"/>
             <RowDefinition Height="2*"/>
         </Grid.RowDefinitions>
 
 
         <!--******************************************** Zone title *********************************************-->
         <Grid Grid.Row="0">
-            <TextBlock Text="Pendu" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="24" FontWeight="Bold"/>
+            <TextBlock Text="꧁♱ THE FALLEN ANGEL ♱꧂" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="24" FontWeight="Bold"/>
         </Grid>
         <!--******************************************** End of  Zone title *********************************************-->
 
         <!--******************************************** Zone game *********************************************-->
-        <Grid Grid.Row="1">
+        <Grid Grid.Row="2">
             <!-- Game content goes here -->
             <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="4*"/>
-                <ColumnDefinition Width="6*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="400"/>
+                <ColumnDefinition Width="*"/>
             </Grid.ColumnDefinitions>
 
             <!--********************************************  Zone Image *********************************************-->
@@ -45,6 +46,15 @@
                     <ColumnDefinition Width="*"/>
                     <ColumnDefinition Width="*"/>
                     <ColumnDefinition Width="*"/>
+                    
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
                     <ColumnDefinition Width="*"/>
                 </Grid.ColumnDefinitions>
 
@@ -53,11 +63,54 @@
                 <Grid.RowDefinitions>
                     <RowDefinition Height="*"/>
                     <RowDefinition Height="*"/>
-                    <RowDefinition Height="*"/>
-                    <RowDefinition Height="*"/>
                 </Grid.RowDefinitions>
 
                 <Button Grid.Row="0" Grid.Column="0" Content="A"></Button>
+                <Button Grid.Row="0" Grid.Column="1" Content="B"></Button>
+                <Button Grid.Row="0" Grid.Column="2" Content="C"></Button>
+                <Button Grid.Row="0" Grid.Column="3" Content="D"></Button>
+                
+                <Button Grid.Row="0" Grid.Column="4" Content="E"></Button>
+                <Button Grid.Row="0" Grid.Column="5" Content="F"></Button>
+                <Button Grid.Row="0" Grid.Column="6" Content="G"></Button>
+                <Button Grid.Row="0" Grid.Column="7" Content="H"></Button>
+                
+                <Button Grid.Row="0" Grid.Column="8" Content="I"></Button>
+                <Button Grid.Row="0" Grid.Column="9" Content="J"></Button>
+                <Button Grid.Row="0" Grid.Column="10" Content="K"></Button>
+                <Button Grid.Row="0" Grid.Column="11" Content="L"></Button>
+                <Button Grid.Row="0" Grid.Column="12" Content="M"></Button>
+
+                <Button Grid.Row="1" Grid.Column="0" Content="N"></Button>
+                <Button Grid.Row="1" Grid.Column="1" Content="O"></Button>
+                <Button Grid.Row="1" Grid.Column="2" Content="P"></Button>
+                <Button Grid.Row="1" Grid.Column="3" Content="Q"></Button>
+
+                <Button Grid.Row="1" Grid.Column="4" Content="R"></Button>
+                <Button Grid.Row="1" Grid.Column="5" Content="S"></Button>
+                <Button Grid.Row="1" Grid.Column="6" Content="T"></Button>
+                <Button Grid.Row="1" Grid.Column="7" Content="U"></Button>
+
+                <Button Grid.Row="1" Grid.Column="8" Content="V"></Button>
+                <Button Grid.Row="1" Grid.Column="9" Content="W"></Button>
+                <Button Grid.Row="1" Grid.Column="10" Content="X"></Button>
+                <Button Grid.Row="1" Grid.Column="11" Content="Y"></Button>
+                <Button Grid.Row="1" Grid.Column="12" Content="Z"></Button>
+                <Grid.Resources>
+                    <Style TargetType="{x:Type Button}">
+                        <Setter Property="Margin" Value="0"/>
+                        <Setter Property="Background" Value="WhiteSmoke"/>
+                        <Setter Property="FontSize" Value="20"/>
+                        <Setter Property="TextBlock.TextAlignment" Value="Center"
+    />
+
+                        <Style.Resources>
+                            <Style TargetType="Border">
+                                <Setter Property="CornerRadius" Value="10" />
+                            </Style>
+                        </Style.Resources>
+                    </Style>
+                </Grid.Resources>
 
 
 
