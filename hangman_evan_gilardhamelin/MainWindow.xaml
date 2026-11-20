@@ -8,6 +8,16 @@
         Title="MainWindow" Height="450" Width="800">
 
     <Grid>
+        <Grid.Background>
+            <ImageBrush ImageSource="/hangman_evan_gilardhamelin;component/Resources/Background/Angel_1.png"
+                        Stretch="Fill">
+                <ImageBrush.RelativeTransform>
+                    <RotateTransform Angle="270"
+                                     CenterX="0.5"
+                                     CenterY="0.5" />
+                </ImageBrush.RelativeTransform>
+            </ImageBrush>
+        </Grid.Background>
 
         <Grid.RowDefinitions>
             <RowDefinition Height="4*"/>
@@ -18,7 +28,7 @@
 
         <!--******************************************** Zone title *********************************************-->
         <Grid Grid.Row="0">
-            <TextBlock Text="꧁♱ THE FALLEN ANGEL ♱꧂" HorizontalAlignment="Center" VerticalAlignment="Top" FontSize="25" FontWeight="Bold" Margin="0,21,0,0"/>
+            <TextBlock Text="꧁♱ THE FALLEN ANGEL ♱꧂" HorizontalAlignment="Center" VerticalAlignment="Top" FontSize="25" FontWeight="Bold" Foreground="White" Margin="0,21,0,0"/>
         </Grid>
         <!--******************************************** End of  Zone title *********************************************-->
 
@@ -30,16 +40,23 @@ Orientation="Horizontal"
 HorizontalAlignment="Center"
 VerticalAlignment="Top" Margin="0,32,0,0">
 
-            <TextBlock Text="_" FontSize="35" Foreground="Black" Margin="10"/>
-            <TextBlock Text="_" FontSize="35" Foreground="Black" Margin="10"/>
-            <TextBlock Text="_" FontSize="35" Foreground="Black" Margin="10"/>
-            <TextBlock Text="_" FontSize="35" Foreground="Black" Margin="10"/>
-            <TextBlock Text="_" FontSize="35" Foreground="Black" Margin="10"/>
+            <TextBlock Text="_" FontSize="35" Foreground="White" Margin="10"/>
+            <TextBlock Text="_" FontSize="35" Foreground="White" Margin="10"/>
+            <TextBlock Text="_" FontSize="35" Foreground="white" Margin="10"/>
+            <TextBlock Text="_" FontSize="35" Foreground="White" Margin="10"/>
+            <TextBlock Text="_" FontSize="35" Foreground="white" Margin="10"/>
 
         </StackPanel>
 
 
 
+        
+        <!-- Grid game -->
+        <Grid Grid.Row="1">
+            
+            
+            
+        </Grid>
 
 
         <Grid Grid.Row="2">
