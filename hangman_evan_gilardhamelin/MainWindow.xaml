@@ -28,38 +28,62 @@
 
         <!--******************************************** Zone title *********************************************-->
         <Grid Grid.Row="0">
-            <TextBlock Text="꧁♱ THE FALLEN ANGEL ♱꧂" HorizontalAlignment="Center" VerticalAlignment="Top" FontSize="25" FontWeight="Bold" Foreground="White" Margin="0,21,0,0"/>
+            <TextBlock Text="꧁♱ THE FALLEN ANGEL ♱꧂" HorizontalAlignment="Center" VerticalAlignment="Top" FontSize="25" FontWeight="Bold" Foreground="White" Margin="0,10,0,0"/>
+            <StackPanel Orientation="Horizontal"
+                        HorizontalAlignment="Right"
+                        VerticalAlignment="Top"
+                        Margin="0,10,10,0">
+                <Button x:Name="RestartButton"
+                        Content="Recommencer"
+                        Click="RestartButton_Click"
+                        Margin="4"
+                        Padding="8,4" />
+                <Button x:Name="QuitButton"
+                        Content="Quitter"
+                        Click="QuitButton_Click"
+                        Margin="4"
+                        Padding="8,4" />
+            </StackPanel>
         </Grid>
         <!--******************************************** End of  Zone title *********************************************-->
 
 
 
         <!-- Mot à deviner -->
-        <StackPanel Grid.Row="0"
-Orientation="Horizontal"
-HorizontalAlignment="Center"
-VerticalAlignment="Top" Margin="0,32,0,0">
-
-            <TextBlock Text="_" FontSize="35" Foreground="White" Margin="10"/>
-            <TextBlock Text="_" FontSize="35" Foreground="White" Margin="10"/>
-            <TextBlock Text="_" FontSize="35" Foreground="white" Margin="10"/>
-            <TextBlock Text="_" FontSize="35" Foreground="White" Margin="10"/>
-            <TextBlock Text="_" FontSize="35" Foreground="white" Margin="10"/>
-
+        <StackPanel Grid.Row="1"
+                    x:Name="WordDisplayStackPanel"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Top"
+                    Margin="55,165,0,0">
+            <TextBlock x:Name="WordLetter1" Text="_" FontSize="35" Foreground="White" Margin="10"/>
+            <TextBlock x:Name="WordLetter2" Text="_" FontSize="35" Foreground="White" Margin="10"/>
+            <TextBlock x:Name="WordLetter3" Text="_" FontSize="35" Foreground="White" Margin="10"/>
+            <TextBlock x:Name="WordLetter4" Text="_" FontSize="35" Foreground="White" Margin="10"/>
+            <TextBlock x:Name="WordLetter5" Text="_" FontSize="35" Foreground="White" Margin="10"/>
         </StackPanel>
 
+        <TextBlock x:Name="GameStatusTextBlock"
+                   Grid.Row="1"
+                   HorizontalAlignment="Center"
+                   VerticalAlignment="Top"
+                   Margin="0,20,0,0"
+                   FontSize="18"
+                   FontWeight="Bold"
+                   Foreground="White" />
 
 
-        
+
+
         <!-- Grid game -->
         <Grid Grid.Row="1">
-            
-            
-            
+
+
+
         </Grid>
 
 
-        <Grid Grid.Row="2">
+        <Grid Grid.Row="2" Name="gameGrid">
             <!-- Game content goes here -->
 
             <Grid.ColumnDefinitions>
@@ -137,6 +161,7 @@ VerticalAlignment="Top" Margin="0,32,0,0">
                 <Button Grid.Row="1" Grid.Column="12" Content="Z"></Button>
                 <Grid.Resources>
                     <Style TargetType="{x:Type Button}">
+                        <EventSetter Event="Click" Handler="LetterButton_Click"/>
                         <Setter Property="Margin" Value="0"/>
                         <Setter Property="Background" Value="Black"/>
                         <Setter Property="FontSize" Value="20"/>
@@ -150,7 +175,7 @@ VerticalAlignment="Top" Margin="0,32,0,0">
                         </Style.Resources>
                     </Style>
                 </Grid.Resources>
-			</Grid>
+            </Grid>
 
             <!--******************************************** End of Zone keypad *********************************************-->
         </Grid>
@@ -175,6 +200,12 @@ VerticalAlignment="Top" Margin="0,32,0,0">
                    FontWeight="Bold"
                    Foreground="White" />
         <!--******************************************** End of Zone game *********************************************-->
+        
+        <!-- personne qui on essayer:
+        mr venki
+        ilhan
+        yanis colinmaire
+        enzo adado -->
 
-    </Grid>
+    </Grid> 
 </Window>
