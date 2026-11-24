@@ -1,4 +1,4 @@
-﻿<Window x:Class="hangman_evan_gilardhamelin.MainWindow"
+<Window x:Class="hangman_evan_gilardhamelin.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
@@ -150,14 +150,30 @@ VerticalAlignment="Top" Margin="0,32,0,0">
                         </Style.Resources>
                     </Style>
                 </Grid.Resources>
-
-
-
-
-            </Grid>
+			</Grid>
 
             <!--******************************************** End of Zone keypad *********************************************-->
         </Grid>
+
+        <TextBlock x:Name="TimerTextBlock"
+                   Grid.Row="2"
+                   Text="Temps : 00:15"
+                   HorizontalAlignment="Right"
+                   VerticalAlignment="Bottom"
+                   Margin="0,0,15,10"
+                   FontSize="18"
+                   FontWeight="Bold"
+                   Foreground="White" />
+
+        <TextBlock x:Name="LivesTextBlock"
+                   Grid.Row="2"
+                   Text="Vies : 5"
+                   HorizontalAlignment="Left"
+                   VerticalAlignment="Bottom"
+                   Margin="15,0,0,10"
+                   FontSize="18"
+                   FontWeight="Bold"
+                   Foreground="White" />
         <!--******************************************** End of Zone game *********************************************-->
 
     </Grid>
