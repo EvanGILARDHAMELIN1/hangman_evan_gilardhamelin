@@ -99,5 +99,17 @@
   <ItemGroup>
     <Resource Include="Resources\Background\Angel_1.png" />
   </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\Background\Angel_2.png" />
+    <Resource Include="Resources\Background\Angel_3.png" />
+    <Resource Include="Resources\Background\Angel_4.png" />
+    <Resource Include="Resources\Background\Angel_5 .png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\words.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Resources\Devils Never Cry %28Power Glove Lullaby Mix%29.mp3" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
